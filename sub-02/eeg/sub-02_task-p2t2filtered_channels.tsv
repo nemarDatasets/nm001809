@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EEG LE-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG F4-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG C4-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG P4-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG P3-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG C3-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+EEG F3-Pz	EEG	µV	1.0	50.0	ElectroEncephaloGram	300.0	good	n/a
+Trigger	TRIG	n/a	1.0	50.0	Trigger	300.0	good	n/a
