@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jazmin Morrone": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/c3sw32zn4m",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001809",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "73.31 MB (62 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "BIDS-formatted EEG dataset from a test-retest study of wireless dry-electrode EEG recorded during a dynamic psychomotor virtual reality task. It is intended to support assessment of the reliability of dry-electrode EEG in dynamic, ecologically valid settings. The data were originally released on Mendeley Data and reformatted to BIDS for open release.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "test-retest reliability"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "psychomotor task"
+    },
+    {
+      "term": "wireless EEG"
+    }
+  ],
+  "source_hash": "18350de594ad0cae2fc9a5e925e000f6c588a4d12dda9d9f74ce4c307fb3597e"
+}
