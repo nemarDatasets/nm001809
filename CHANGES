@@ -1,3 +1,5 @@
+1.0.2	2026-12-20
+  - Explicitly state 20 total sessions (2 per participant) in README and bump Version to 1.0.2
 1.0.1	2026-12-20
   - Relabelled recordings from participant/block source codes to BIDS sessions (ses-visit1, ses-visit2) and tasks (restpre, vrboxing, restpost); files moved accordingly
   - Set TaskName, TaskDescription, Manufacturer, ManufacturersModelName, SoftwareFilters (1-50 Hz pre-filter) and EEGReference in every _eeg.json
