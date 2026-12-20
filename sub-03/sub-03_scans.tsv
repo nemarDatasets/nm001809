@@ -1,7 +1,7 @@
 filename	acq_time
-eeg/sub-03_task-p3b1filtered_eeg.edf	n/a
-eeg/sub-03_task-p3b2filtered_eeg.edf	n/a
-eeg/sub-03_task-p3b3filtered_eeg.edf	n/a
-eeg/sub-03_task-p3b4filtered_eeg.edf	n/a
-eeg/sub-03_task-p3t1filtered_eeg.edf	n/a
-eeg/sub-03_task-p3t2filtered_eeg.edf	n/a
+ses-visit1/eeg/sub-03_ses-visit1_task-restpost_eeg.edf	n/a
+ses-visit1/eeg/sub-03_ses-visit1_task-restpre_eeg.edf	n/a
+ses-visit1/eeg/sub-03_ses-visit1_task-vrboxing_eeg.edf	n/a
+ses-visit2/eeg/sub-03_ses-visit2_task-restpost_eeg.edf	n/a
+ses-visit2/eeg/sub-03_ses-visit2_task-restpre_eeg.edf	n/a
+ses-visit2/eeg/sub-03_ses-visit2_task-vrboxing_eeg.edf	n/a

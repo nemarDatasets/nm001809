@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Relabelled recordings from participant/block source codes to BIDS sessions (ses-visit1, ses-visit2) and tasks (restpre, vrboxing, restpost); files moved accordingly
+  - Set TaskName, TaskDescription, Manufacturer, ManufacturersModelName, SoftwareFilters (1-50 Hz pre-filter) and EEGReference in every _eeg.json
+  - Added EthicsApprovals and paper references (DOI 10.1002/brb3.70448, PMC12034225) to dataset_description.json
+  - Rewrote README with the source-to-BIDS mapping, event/timing notes, ethics and directory layout
+1.0.0	2026-12-17
   - Initial BIDS conversion from https://data.mendeley.com/datasets/c3sw32zn4m/1 (DOI 10.17632/c3sw32zn4m)

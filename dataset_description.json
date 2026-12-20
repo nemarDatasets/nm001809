@@ -13,9 +13,14 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Ethical approval was granted by the St Mary's University Ethics Committee (SMU_ETHICS_2023-24_494), in accordance with the ethical standards established in the Declaration of Helsinki."
+  ],
   "ReferencesAndLinks": [
-    "https://data.mendeley.com/datasets/c3sw32zn4m/1"
+    "https://data.mendeley.com/datasets/c3sw32zn4m/1",
+    "https://doi.org/10.1002/brb3.70448",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12034225/"
   ],
   "SourceDatasets": [
     {
