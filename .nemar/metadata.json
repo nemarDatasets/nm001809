@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
-  "description": "This dataset contains wireless dry-electrode EEG recorded from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart (test and retest), with resting baseline, VR task, and post-task rest recordings, to allow assessment of test-retest reliability in an ecologically valid setting. The release comprises 60 recordings reformatted to BIDS from the original Mendeley Data deposit.",
+  "description": "This dataset contains EEG recorded with a wireless dry-electrode system (Wearable Sensing DSI-7) from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart, with resting baseline, VR task, and post-task rest recordings. This allows assessment of the test-retest reliability of dry-electrode EEG in an ecologically valid setting. The data are a BIDS reformatting of an earlier Mendeley Data release.",
+  "methods_description": "Seven EEG channels (F3, F4, C3, C4, Pz, P3, P4; referenced to linked ears) plus a Trigger channel were recorded at 300 Hz with a Wearable Sensing DSI-7 dry-electrode system, with 1-50 Hz pre-filtering. Each visit comprised a pre-task eyes-open rest, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,22 +18,25 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "dry electrodes"
+      "term": "dry electrode"
     },
     {
-      "term": "test-retest reliability"
+      "term": "wireless EEG"
     },
     {
       "term": "virtual reality"
     },
     {
-      "term": "psychomotor performance"
+      "term": "test-retest reliability"
     },
     {
-      "term": "wearable"
+      "term": "psychomotor task"
     }
   ],
   "related_identifiers": [
@@ -73,6 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "EEG was recorded with a Wearable Sensing DSI-7 wireless dry-electrode system at 300 Hz from 7 channels (F3, F4, C3, C4, Pz, P3, P4; referenced to linked ears) plus a trigger channel. Signals were pre-filtered at 1-50 Hz. Each session included pre-task rest, a VR boxing focus-ball task of three 3-minute rounds with 1-minute rests, and post-task rest.",
-  "source_hash": "21baa67e1d6e960f2cbb910e5c33f139d60e36bc76c121970f8c084ee2061fdc"
+  "source_hash": "c3d3002e8ae0996ec33a7e4fb5cbfe0f9014b689cc3b16641dcec121fbd7ac9d"
 }
