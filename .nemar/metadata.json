@@ -1,9 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
+  "description": "This dataset contains wireless dry-electrode EEG recorded from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart (test and retest), with resting baseline, VR task, and post-task rest recordings, to allow assessment of test-retest reliability in an ecologically valid setting. The release comprises 60 recordings reformatted to BIDS from the original Mendeley Data deposit.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Jazmin Morrone": {}
+    "Jazmin Morrone": {
+      "orcid": "0009-0007-3886-5957",
+      "affiliations": [
+        {
+          "name": "Faculty of Sport, Allied Health, and Performance Science St Mary's University  London UK"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "test-retest reliability"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "psychomotor performance"
+    },
+    {
+      "term": "wearable"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/c3sw32zn4m",
@@ -19,16 +50,18 @@
       "identifier": "https://nemar.org/dataset/nm001809",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1002/brb3.70448",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "73.31 MB (62 files)"
   ],
@@ -40,29 +73,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "BIDS-formatted EEG dataset from a test-retest study of wireless dry-electrode EEG recorded during a dynamic psychomotor virtual reality task. It is intended to support assessment of the reliability of dry-electrode EEG in dynamic, ecologically valid settings. The data were originally released on Mendeley Data and reformatted to BIDS for open release.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "test-retest reliability"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "psychomotor task"
-    },
-    {
-      "term": "wireless EEG"
-    }
-  ],
-  "source_hash": "18350de594ad0cae2fc9a5e925e000f6c588a4d12dda9d9f74ce4c307fb3597e"
+  "methods_description": "EEG was recorded with a Wearable Sensing DSI-7 wireless dry-electrode system at 300 Hz from 7 channels (F3, F4, C3, C4, Pz, P3, P4; referenced to linked ears) plus a trigger channel. Signals were pre-filtered at 1-50 Hz. Each session included pre-task rest, a VR boxing focus-ball task of three 3-minute rounds with 1-minute rests, and post-task rest.",
+  "source_hash": "21baa67e1d6e960f2cbb910e5c33f139d60e36bc76c121970f8c084ee2061fdc"
 }
