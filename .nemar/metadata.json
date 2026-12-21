@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
-  "description": "This dataset contains EEG recorded with a wireless dry-electrode system (Wearable Sensing DSI-7) from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart, with resting baseline, VR task, and post-task rest recordings. This allows assessment of the test-retest reliability of dry-electrode EEG in an ecologically valid setting. The data are a BIDS reformatting of an earlier Mendeley Data release.",
-  "methods_description": "Seven EEG channels (F3, F4, C3, C4, Pz, P3, P4; referenced to linked ears) plus a Trigger channel were recorded at 300 Hz with a Wearable Sensing DSI-7 dry-electrode system, with 1-50 Hz pre-filtering. Each visit comprised a pre-task eyes-open rest, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest.",
+  "description": "Test-retest EEG dataset recorded with a wireless dry-electrode system (Wearable Sensing DSI-7) from 10 participants performing a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart, with resting periods before and after the VR task, giving 60 recordings in total. The dataset supports evaluation of the feasibility and test-retest reliability of dry-electrode EEG in an ecologically valid setting.",
+  "methods_description": "Seven-channel EEG (F3, F4, C3, C4, P3, P4, Pz) plus a trigger channel was recorded at 300 Hz with a Wearable Sensing DSI-7 wireless dry-electrode system, pre-filtered at 1-50 Hz. Each session comprised a resting baseline, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest, repeated 24 hours later.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,16 +24,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "dry electrode"
+      "term": "dry electrodes"
     },
     {
-      "term": "wireless EEG"
+      "term": "test-retest reliability"
     },
     {
       "term": "virtual reality"
     },
     {
-      "term": "test-retest reliability"
+      "term": "wireless EEG"
     },
     {
       "term": "psychomotor task"
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c3d3002e8ae0996ec33a7e4fb5cbfe0f9014b689cc3b16641dcec121fbd7ac9d"
+  "source_hash": "ed74a77ec49c82b10cdfcaf2af808157aed492932cc32ce3baf021b6aa962916"
 }
