@@ -1,3 +1,5 @@
+1.0.3	2026-12-21
+  - *_eeg.json and README: set EEGReference to Pz on the 24 -Pz-referenced recordings (leaving LE on the 36 -LE recordings) and documented both channel-reference sets in README; bumped Version to 1.0.3.
 1.0.2	2026-12-20
   - Explicitly state 20 total sessions (2 per participant) in README and bump Version to 1.0.2
 1.0.1	2026-12-20

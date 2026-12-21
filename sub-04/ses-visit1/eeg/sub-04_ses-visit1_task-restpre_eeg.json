@@ -1,26 +1,26 @@
 {
-    "TaskName": "restpre",
-    "Manufacturer": "Wearable Sensing",
-    "PowerLineFrequency": "n/a",
-    "SamplingFrequency": 300.0,
-    "SoftwareFilters": {
-        "BandpassFilter": {
-            "LowCutoff": 1.0,
-            "HighCutoff": 50.0,
-            "Description": "Archived signals were already filtered 1-50 Hz by the DSI-7 system before release."
-        }
-    },
-    "RecordingDuration": 63.99666666666667,
-    "RecordingType": "continuous",
-    "EEGReference": "LE",
-    "EEGGround": "n/a",
-    "EEGPlacementScheme": "n/a",
-    "EEGChannelCount": 7,
-    "EOGChannelCount": 0,
-    "ECGChannelCount": 0,
-    "EMGChannelCount": 0,
-    "MiscChannelCount": 0,
-    "TriggerChannelCount": 1,
-    "TaskDescription": "Resting baseline recorded before the VR boxing focus-ball task (pre-VRex rest) at this visit.",
-    "ManufacturersModelName": "DSI-7"
+  "TaskName": "restpre",
+  "Manufacturer": "Wearable Sensing",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 300.0,
+  "SoftwareFilters": {
+    "BandpassFilter": {
+      "LowCutoff": 1.0,
+      "HighCutoff": 50.0,
+      "Description": "Archived signals were already filtered 1-50 Hz by the DSI-7 system before release."
+    }
+  },
+  "RecordingDuration": 63.99666666666667,
+  "RecordingType": "continuous",
+  "EEGReference": "Pz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 7,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Resting baseline recorded before the VR boxing focus-ball task (pre-VRex rest) at this visit.",
+  "ManufacturersModelName": "DSI-7"
 }
