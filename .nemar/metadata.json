@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
-  "description": "This dataset contains wireless dry-electrode EEG recorded from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart (test and retest), with resting baselines before and after the task, yielding 60 recordings. It supports assessment of the test-retest reliability of dry-electrode EEG in an ecologically valid setting.",
-  "methods_description": "EEG was recorded with a Wearable Sensing DSI-7 wireless dry-electrode system (7 EEG channels plus a trigger channel, 300 Hz sampling, pre-filtered 1-50 Hz). Each session comprised a pre-task eyes-open rest, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest. Two visits were held 24 hours apart.",
+  "description": "This dataset contains EEG recorded with a wireless dry-electrode system (Wearable Sensing DSI-7) from 10 participants performing a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart (test and retest), with resting periods before and after the task, to support assessment of test-retest reliability of dry-electrode EEG in an ecologically valid setting. The release comprises 60 recordings reformatted to BIDS from the original Mendeley Data deposit.",
+  "methods_description": "EEG was recorded at 300 Hz with a 7-channel wireless dry-electrode DSI-7 system plus a trigger channel, with pre-filtering at 1-50 Hz. Each session included a seated eyes-open rest, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest. Sessions were repeated 24 hours later.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,13 +18,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "dry electrodes"
+      "term": "dry electrode"
     },
     {
       "term": "test-retest reliability"
@@ -33,10 +30,10 @@
       "term": "virtual reality"
     },
     {
-      "term": "wireless EEG"
+      "term": "psychomotor task"
     },
     {
-      "term": "psychomotor task"
+      "term": "wireless EEG"
     }
   ],
   "related_identifiers": [
@@ -77,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "605753635751935745ff82b750bdaf14df826a22122f24d66f77ca79fe6cb343"
+  "source_hash": "07adf5224ba1473485c7693a874ba9a384f13e62470f0ec2e4c096f27e554979"
 }
