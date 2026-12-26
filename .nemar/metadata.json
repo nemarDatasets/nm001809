@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest of wireless dry-electrode EEG during a dynamic psychomotor virtual reality task.",
-  "description": "Test-retest EEG dataset recorded with a wireless dry-electrode system (Wearable Sensing DSI-7) from 10 participants performing a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart, with resting baselines before and after the VR task, giving 60 recordings in total. The data support assessment of the feasibility and test-retest reliability of dry-electrode EEG in an ecologically valid setting.",
-  "methods_description": "Seven-channel EEG plus a trigger channel was recorded at 300 Hz with a Wearable Sensing DSI-7 wireless dry-electrode system, pre-filtered at 1-50 Hz. Each visit included an eyes-open resting baseline, a roughly 11-minute VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest. Visits were separated by 24 hours.",
+  "description": "This dataset contains wireless dry-electrode EEG recorded from 10 participants during a dynamic psychomotor virtual reality boxing task. Each participant was recorded at two visits 24 hours apart (test and retest), with resting baselines before and after the task, yielding 60 recordings. It supports assessment of the test-retest reliability of dry-electrode EEG in an ecologically valid setting.",
+  "methods_description": "EEG was recorded with a Wearable Sensing DSI-7 wireless dry-electrode system (7 EEG channels plus a trigger channel, 300 Hz sampling, pre-filtered 1-50 Hz). Each session comprised a pre-task eyes-open rest, a VR boxing focus-ball task (three 3-minute rounds with 1-minute rests), and a post-task rest. Two visits were held 24 hours apart.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a3cfe75da56e53df8ab640bd0b772ba05f03fe038ea6f761f25d55aa71fcf5c5"
+  "source_hash": "605753635751935745ff82b750bdaf14df826a22122f24d66f77ca79fe6cb343"
 }
